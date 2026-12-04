@@ -1,0 +1,8 @@
+{
+  "name": "argos-check-review",
+  "version": "1.0.2",
+  "description": "Use when reviewing or self-checking an Argos V2 check definition (a Confluence check page) to decide if it is ready to build, and to get specific fixes.",
+  "author": {
+    "name": "StatBid"
+  }
+}
